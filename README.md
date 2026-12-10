@@ -65,3 +65,14 @@ This repository documents my journey towards becoming a Microsoft Azure Administ
 | Project | Description |
 |----------|-------------|
 | [01 - Azure Identity and Governance](./01%20-%20Azure%20Identity%20and%20Governance/) | Microsoft Entra ID administration, identity governance, guest access, dynamic groups, and bulk operations
+
+
+
+
+
+## Projects
+
+| Project | Description |
+|----------|-------------|
+| ./01%20-%20Azure%20Identity%20and%20Governance/ | Microsoft Entra ID governance, tenant security, dynamic groups, guest users, and bulk administration. |
+| ./02%20-%20Azure%20AD%20Users%20and%20Groups%20Administration/ | User lifecycle management, group administration, access control, and identity management in Microsoft Entra ID. |
