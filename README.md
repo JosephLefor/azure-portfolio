@@ -56,3 +56,12 @@ This repository documents my journey towards becoming a Microsoft Azure Administ
 ## Contact
 
 - LinkedIn: To be added
+
+
+
+
+## Projects
+
+| Project | Description |
+|----------|-------------|
+| [01 - Azure Identity and Governance](./01%20-%20Azure%20Identity%20and%20Governance/) | Microsoft Entra ID administration, identity governance, guest access, dynamic groups, and bulk operations
