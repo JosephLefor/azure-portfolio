@@ -27,12 +27,6 @@ Hi, I'm Joseph Lefor.
 | 11 - Azure Backup and Recovery Services Vault | Planned |
 | 12 - Azure Monitoring and Maintenance | Planned |
 | 13 - Azure Resource Health and Diagnostics | Planned |
-| 14 - AZ-104 Exam Preparation Labs and Practice Tests | Planned |
-
-## Certifications
-
-- Microsoft AZ-104: Azure Administrator Associate (In Progress)
-- Microsoft AI-900: Azure AI Fundamentals (Planned)
 
 ## Skills Being Developed
 
@@ -55,14 +49,5 @@ This repository documents my journey towards becoming a Microsoft Azure Administ
 
 ## Contact
 
-- LinkedIn: To be added
-
-
-
-
-## Projects
-
-| Project | Description |
-|----------|-------------|
-| [01 - Azure Identity and Governance](./01%20-%20Azure%20Identity%20and%20Governance/) | Microsoft Entra ID administration, identity governance, guest access, dynamic groups, and bulk operations
-
+- LinkedIn: https://www.linkedin.com/in/joseph-lefor-lefor-512b51160/
+  
